@@ -8,7 +8,7 @@ foo foo foo[text](https://www.youtube.com/)
 bar bar bar
 bar bar
 bar bar bar
-
+![alt](./my-img.jpg)
 ***
 
 ### 3. baz
